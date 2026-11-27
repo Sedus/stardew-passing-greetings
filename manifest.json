@@ -1,0 +1,16 @@
+{
+  "Name": "Passing Greetings",
+  "Author": "Sedus",
+  "Version": "1.0.0",
+  "Description": "Automatically completes daily NPC conversations when you walk nearby, with in-game configuration support.",
+  "UniqueID": "Sedus.Passing.Greetings",
+  "EntryDll": "Passing.Greetings.dll",
+  "MinimumApiVersion": "4.5.2",
+  "UpdateKeys": [],
+  "Dependencies": [
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "IsRequired": false
+    }
+  ]
+}
