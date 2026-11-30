@@ -1,12 +1,12 @@
 {
   "Name": "Passing Greetings",
   "Author": "Sedus",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Description": "Automatically completes daily NPC conversations when you walk nearby, with in-game configuration support.",
   "UniqueID": "Sedus.Passing.Greetings",
   "EntryDll": "PassingGreetings.dll",
   "MinimumApiVersion": "4.5.2",
-  "UpdateKeys": [],
+  "UpdateKeys": [ "GitHub:Sedus/stardew-passing-greetings", "Nexus:56116" ],
   "Dependencies": [
     {
       "UniqueID": "spacechase0.GenericModConfigMenu",
